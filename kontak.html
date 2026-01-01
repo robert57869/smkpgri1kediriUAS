@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | SMK PGRI 1 Kediri</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <img src="img/logo.png" class="logo">
+        <span class="school-name">SMK PGRI 1 Kediri</span>
+      </div>
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="jurusan.html">Jurusan</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="kontak.html" class="active">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <h1>Kontak Kami</h1>
+    <p>Hubungi SMK PGRI 1 Kediri untuk informasi lebih lanjut</p>
+  </section>
+
+  <section class="section">
+    <div class="container contact-wrapper">
+      <div class="contact-info">
+        <h2>Informasi Kontak</h2>
+        <div class="info-item">
+          <div class="info-content">
+            <h3>Alamat</h3>
+            <p>Jl. Contoh No. 123, Kediri</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-content">
+            <h3>Telepon</h3>
+            <p>(0354) 123456</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-content">
+            <h3>Email</h3>
+            <p>info@smkpgri1kediri.sch.id</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrapper">
+        <h2>Kirim Pesan</h2>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" required>
+          </div>
+          <div class="form-group">
+            <label>Pesan</label>
+            <textarea required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Kirim</button>
+          <div class="form-message success">Pesan berhasil dikirim!</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2025 SMK PGRI 1 Kediri</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
